@@ -31,7 +31,7 @@ Blacksite started as a way to go past passing certifications and actually master
 
 ![SillyAuthority lab artwork](/assets/media/blacksite/sillyauthority-cover-by-bericontraster.webp)
 
-> The writeup is available on [Medium](https://medium.com/@bericontraster/inside-sillyauthority-a-complete-pentest-of-a-purpose-built-ad-lab-7fc6978e18f8).
+> The writeup is available on [Medium](https://medium.com/@bericontraster/inside-sillyauthority-a-complete-pentest-of-a-purpose-built-ad-lab-7fc6978e18f8) and [bericontraster.com](https://bericontraster.com/posts/pentesting-an-enterprise-active-directory-environment/).
 
 **Name:** SillyAuthority  
 **Difficulty:** Medium  
@@ -48,7 +48,7 @@ Blacksite started as a way to go past passing certifications and actually master
 
 The client has provided the following credentials for authenticated testing of the environment: `ethan.mercer:E7han!Ops#Mercury26`.
 
-> The writeup will be available on [Medium](https://medium.com/@bericontraster) soon.
+> The writeup is available on [Medium](https://medium.com/@bericontraster/pre-win2k-to-domain-admin-a-five-step-active-directory-kill-chain-cascading-trust-8cd1cdbcba59?sharedUserId=bericontraster) and [bericontraster.com](https://bericontraster.com/posts/pre-win2k-to-domain-admin-a-five-step-active-directory-kill-chain-cascading-trust/).
 
 **Name:** Cascading Trust  
 **Difficulty:** Medium  
